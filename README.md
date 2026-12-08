@@ -4,10 +4,10 @@ I'm a Computer Science undergraduate at Kasetsart University interested in softw
 
 | Project | What to review | Stack |
 | :--- | :--- | :--- |
-| [Rungarun Minimart](rungarun/) | Store management web app, member loyalty app, and my contribution to the systems analysis documentation | React, React Native, Expo, Node.js, Express, MySQL |
 | [Dormitory Internet Network Management](dormitory-network/) | Room configuration, a React settings form, and sign-in alert triage | React, Node.js, RouterOS REST API |
 | [SnapQuest AI](toothlane/) | Camera image preparation, AI-assisted mission verification, and mission scoring | React Native, Expo, Node.js, REST API, Gemini API |
 | [Personal AI Agent for Windows](personal-ai-agent/) | AI provider contracts and versioned local database migrations | Electron, React, TypeScript, SQLite |
+| [Rungarun Minimart](rungarun/) | Store management web app, member loyalty app, and my contribution to the systems analysis documentation | React, React Native, Expo, Node.js, Express, MySQL |
 
 [GitHub profile](https://github.com/thelordpumin-lgtm)
 
