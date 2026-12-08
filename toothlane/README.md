@@ -1,6 +1,8 @@
-# ToothLane (Tood Lane)
+# SnapQuest AI
 
-A React Native and Expo photo challenge app. Players capture objects for missions, and a Node.js backend uses Gemini to identify the contents of a submitted photo.
+**AI-Powered Object Recognition and Photo Challenge Application**
+
+Players capture photos for missions in the React Native and Expo app. A Node.js REST API sends the photos to Gemini to identify objects and check whether they match the mission requirements.
 
 ## Implementation
 
@@ -10,4 +12,4 @@ The capture pipeline resizes large photos while preserving the aspect ratio and 
 - [Mission scoring and save validation](src/utils/logic.js) · Records completed missions and recalculates scores from mission definitions.
 - [Analysis progress](src/components/AnalysisProgress.js) · Shows elapsed wait time and provides an accessibility label while the server responds.
 
-**Status** · Web, iOS, and Android exports passed. Physical camera checks and live Gemini validation remain pending for the current development build.
+**Status** · In development. Web, iOS, and Android exports passed. Physical camera checks and live Gemini validation remain pending.

@@ -5,7 +5,7 @@ I'm a Computer Science undergraduate at Kasetsart University interested in softw
 | Project | What to review | Stack |
 | :--- | :--- | :--- |
 | [Dormitory Internet Network Management](dormitory-network/) | Room configuration, a React settings form, and sign-in alert triage | React, Node.js, RouterOS REST API |
-| [ToothLane (Tood Lane)](toothlane/) | Camera image preparation, mission scoring, and validation of saved data | React Native, Expo, Node.js, Gemini API |
+| [SnapQuest AI](toothlane/) | Camera image preparation, AI-assisted mission verification, and mission scoring | React Native, Expo, Node.js, REST API, Gemini API |
 | [Personal AI Agent for Windows](personal-ai-agent/) | AI provider contracts and versioned local database migrations | Electron, React, TypeScript, SQLite |
 
 [GitHub profile](https://github.com/thelordpumin-lgtm)
